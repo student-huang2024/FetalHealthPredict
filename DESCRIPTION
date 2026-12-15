@@ -1,0 +1,20 @@
+Package: FetalHealthPredict
+Type: Package
+Title: Classify Cardiotocography Records Using a Trained Tree Ensemble
+Version: 0.1.2
+Authors@R: person("Yiming", "Huang", email = "Yiming.Huang2403@student.xjtlu.edu.cn",
+    role = c("aut", "cre"))
+Description: Reproduces a BIO215 course classifier for fetal cardiotocography
+    records. Validates 21 numeric measurements, derives ten predictors and
+    applies a fitted XGBoost classifier with a fixed decision threshold.
+    Provides sample records for single and batch prediction. Intended for
+    educational use only.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.3.0)
+Imports:
+    stats,
+    utils,
+    xgboost (>= 3.2.1.1)
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
