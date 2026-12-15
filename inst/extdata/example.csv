@@ -1,0 +1,7 @@
+"baseline_value","accelerations","fetal_movement","uterine_contractions","light_decelerations","severe_decelerations","prolongued_decelerations","abnormal_short_term_variability","mean_short_term_variability","pct_abnormal_long_term_variability","mean_long_term_variability","hist_width","hist_min","hist_max","hist_peaks","hist_zeroes","hist_mode","hist_mean","hist_median","hist_variance","hist_tendency"
+133,0.003,0,0.008,0.003,0,0,16,2.1,0,13.4,130,68,198,5,1,141,135,138,13,0
+139,0.002,0.002,0.002,0,0,0,64,0.4,29,6.5,28,135,163,1,0,161,152,157,13,1
+143,0,0,0.001,0,0,0,68,0.3,6,9.6,27,132,159,1,0,144,144,146,1,0
+135,0,0.001,0,0,0,0,56,1,39,16.4,89,67,156,8,0,143,140,142,6,1
+131,0.009,0.222,0.006,0.002,0,0,28,1.5,0,5.4,87,71,158,2,0,141,137,141,10,1
+159,0,0,0.003,0,0,0,65,0.4,16,10.8,91,81,172,0,0,163,163,165,2,1
