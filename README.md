@@ -137,12 +137,12 @@ within each observed group.
 
 ### Interpreting the results
 
-The deployed threshold (0.2264) maximizes the Youden index
-(sensitivity + specificity - 1) on the 422 held-out records. Because
-this operating point was selected on the evaluation set rather than
-fixed beforehand, sensitivity and specificity at 0.2264 should be
-interpreted as slightly optimistic estimates and verified with a fixed
-threshold on independent data.
+The deployed threshold (0.2264) was selected to maximize the Youden
+index (sensitivity + specificity - 1) on the 422 held-out test records.
+Because this operating point was chosen on the evaluation set rather
+than prespecified, threshold-dependent metrics (sensitivity,
+specificity, and F1) at 0.2264 may be optimistic and should be evaluated
+with a fixed threshold on independent data.
 
 The dataset lacks patient identifiers, so multiple traces from the same
 patient could appear in both partitions and inflate performance. The
